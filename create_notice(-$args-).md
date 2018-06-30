@@ -1,1 +1,12 @@
-test
+# create_notice( $args )
+Creates notices
+
+## Arguments
+* **id** (String) - Identifies the notice
+* **type** (String) - The type of notice, used on notice class in order to setup its color. Possible values are `'notice-info'`, `'notice-warning'`, `'notice-success'`, `'notice-error'`, `'notice-info'`. Default value is `'notice-info'`
+* **content** (String) - Notice content
+* **display_on** (array) - Situations where/when the notice should be displayed. Possible values below
+  * request (array) - An array of arrays with `'key'` and `'value'` parameters
+  * screen_id (array)
+  * activated_plugin (array)
+  * updated_plugin (array)
