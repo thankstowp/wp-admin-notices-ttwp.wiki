@@ -2,4 +2,4 @@
 Main class, responsible for creating notices
 
 ## Methods
-* [create_notice](https://github.com/thankstowp/wp-admin-notices-ttwp/wiki/create_notice)
+* [create_notice( $args )](https://github.com/thankstowp/wp-admin-notices-ttwp/wiki/create_notice)
