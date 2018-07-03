@@ -5,6 +5,7 @@ Creates notices
 * **id** (String) - Identifies the notice
 * **type** (String) - The type of notice, used on notice class in order to setup its color. Possible values are `'notice-info'`, `'notice-warning'`, `'notice-success'`, `'notice-error'`, `'notice-info'`. Default value is `'notice-info'`
 * **content** (String) - Notice content
+* **dismissible** (Boolean) - If notice should be dismissible. 
 * **display_on** (array) - Situations where/when the notice should be displayed. Possible values below
   - **screen_id** (array). Displays the notice on specific admin screen ids. Example: `'screen_id' => array( 'plugins' )`
   - **activated_plugin** (array). Displays if some plugin gets activated. Example: `'activated_plugin' => array('akismet/akismet.php')`
