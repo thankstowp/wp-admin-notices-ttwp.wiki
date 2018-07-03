@@ -6,7 +6,7 @@ Creates notices
 * **type** (String) - The type of notice, used on notice class in order to setup its color. Possible values are `'notice-info'`, `'notice-warning'`, `'notice-success'`, `'notice-error'`, `'notice-info'`. Default value is `'notice-info'`
 * **content** (String) - Notice content
 * **display_on** (array) - Situations where/when the notice should be displayed. Possible values below
-  - **screen_id** (array). Example: `'screen_id' => array( 'plugins' )`
+  - **screen_id** (array). Displays the notice on specific admin screen ids. Example: `'screen_id' => array( 'plugins' )`
   - **activated_plugin** (array). Displays if some plugin gets activated. Example: `'activated_plugin' => array('akismet/akismet.php')`
   - **updated_plugin** (array). Displays if some plugin gets updated. Example: `'updated_plugin' => array('akismet/akismet.php')`
   - **request** (array) - Displays on $_GET or $_POST values. Note: It takes an array of arrays with `'key'` and `'value'` parameters. Example:
