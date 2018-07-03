@@ -13,5 +13,5 @@ Creates notices
   - **updated_plugin** (array). Displays if some plugin gets updated. Example: `'updated_plugin' => array('akismet/akismet.php')`.
   - **request** (array) - Displays on $_GET or $_POST values. Note: It takes an array of arrays with `'key'` and `'value'` parameters. Example:
 `'request' => array( array( 'key' => 'show_notice', 'value' => '1' ), ) `.
-* **keep_active_on** array() - Keeps the notice always opened once the display_on requirements are met, until the user close the notice. Default value is `array( 'activated_plugin', 'updated_plugin' )`,
+* **keep_active_on** (array) - Keeps the notice always opened once the display_on requirements are met, until the user close the notice. Default value is `array( 'activated_plugin', 'updated_plugin' )`,
 
