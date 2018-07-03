@@ -6,7 +6,7 @@ Creates notices
 * **type** (String) - The type of notice, used on notice class in order to setup its color. Possible values are `'notice-info'`, `'notice-warning'`, `'notice-success'`, `'notice-error'`, `'notice-info'`. Default value is `'notice-info'`.
 * **content** (String) - Notice content.
 * **dismissible** (Boolean) - If notice should be dismissible. In other words, if you can close it. Default is `true`.
-* **dismissal_expiration** (int) - Values bigger than zero will make the notice persist after closed. Default is `MONTH_IN_SECONDS`.
+* **dismissal_expiration** (int) - How long in seconds the notice will keep closed. Values bigger than zero will make the notice persist after closed. Default is `MONTH_IN_SECONDS`.
 * **display_on** (array) - Situations where/when the notice should be displayed. Possible values below:
   - **screen_id** (array). Displays the notice on specific admin screen ids. Example: `'screen_id' => array( 'plugins' )`.
   - **activated_plugin** (array). Displays if some plugin gets activated. Example: `'activated_plugin' => array('akismet/akismet.php')`.
