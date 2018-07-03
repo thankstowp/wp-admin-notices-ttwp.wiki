@@ -9,6 +9,6 @@ Creates notices
   - **screen_id** (array). Example: `'screen_id' => array( 'plugins' )`
   - **activated_plugin** (array). Displays if some plugin gets activated. Example: `'activated_plugin' => array('akismet/akismet.php')`
   - **updated_plugin** (array). Displays if some plugin gets updated. Example: `'updated_plugin' => array('akismet/akismet.php')`
-  - **request** (array) - Displays on $_GET or $_POST values. An array of arrays with `'key'` and `'value'` parameters. Example:
+  - **request** (array) - Displays on $_GET or $_POST values. Note: It takes an array of arrays with `'key'` and `'value'` parameters. Example:
 `'request' => array( array( 'key' => 'show_notice', 'value' => '1' ), ) `
 
