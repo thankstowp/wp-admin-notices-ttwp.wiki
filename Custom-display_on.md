@@ -1,9 +1,17 @@
 If the current display_on options aren't enough for you, you can setup custom triggers where/when the notice should be displayed.
 
-In order to do that you only need to create a custom name for your case and a callback, like this:
+In order to do that you only need to create a custom name for your case and a callback using the filter `"ttwpwpan_rule_{$condition}"`, like this:
 
-```
+### 1. Create a custom name and optionally create some parameters
+```php
 'display_on' => array(
    'custom_case' => array('some_parameter'=>'some_value')
 );
+```
+
+### 2. Add a filter 
+```php
+add_filter( "ttwpwpan_rule_{$key}", function( $match = false, $conditions ){
+   return $match;
+}, 10, 2 );
 ```
