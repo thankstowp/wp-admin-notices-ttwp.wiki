@@ -1,1 +1,0 @@
-[Home](https://github.com/thankstowp/wp-admin-notices-ttwp)
