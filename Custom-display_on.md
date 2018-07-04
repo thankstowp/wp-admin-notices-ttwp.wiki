@@ -2,7 +2,7 @@ If the current display_on options aren't enough for you, you can setup custom tr
 
 In order to do that you only need to create a custom name for your case and a callback using the filter `"ttwpwpan_rule_{$condition}"`, like this:
 
-### 1. Create a custom name and optionally create some parameters
+### 1. Create a custom case and optionally create some parameters
 ```php
 'display_on' => array(
    'custom_case' => array('some_parameter'=>'some_value')
