@@ -11,7 +11,10 @@ In order to do that you only need to create a custom name for your case and a ca
 
 ### 2. Add a filter 
 ```php
-add_filter( "ttwpwpan_rule_{$key}", function( $match = false, $conditions ){
+add_filter( "ttwpwpan_rule_" . "custom_case", function( $match = false, $conditions ){
+   if($conditions['some_parameter']=='some_value'){
+      $match = true;
+   }
    return $match;
 }, 10, 2 );
 ```
